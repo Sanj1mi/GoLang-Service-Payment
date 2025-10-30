@@ -1,0 +1,46 @@
+# Бинарные файлы для разных платформ
+/bin/
+/__pycache__/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.app
+
+# Файлы Go
+*.test
+*.prof
+*.out
+*.tar.gz
+
+# Зависимости
+/vendor/
+/go/pkg/
+
+# Кэш модулей
+/.go/
+
+# Файлы IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Операционные системные файлы
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Логи
+*.log
+
+# Environment файлы
+.env
+.env.local
+
